@@ -1,0 +1,2 @@
+pylint server.py > 8b_static_code_analysis
+cat 8b_static_code_analysis
